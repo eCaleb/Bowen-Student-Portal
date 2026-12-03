@@ -2,6 +2,8 @@
 
 A prototype of a university student portal, built in Flutter during the final year of my Computer Science degree. It runs entirely on the device with demo data, so there's no backend.
 
+This is an unofficial personal project, not affiliated with or endorsed by Bowen University, and it uses none of the university's branding.
+
 ## Features
 
 - **Sign up and log in** with a matric number and password. The forms validate input: matric numbers must be 11 letters or digits, and passwords need at least 8 characters with both letters and numbers. The password field has a show/hide toggle.
